@@ -3,3 +3,7 @@ cards:
     url: http://CARDS
     timeout: 3000
     retries: 1
+
+eureka:
+  instance:
+    prefer-ip-address: true
